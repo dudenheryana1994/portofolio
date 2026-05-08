@@ -257,6 +257,11 @@ export default function Portfolio() {
                   <span>Notion</span>
                 </div>
 
+                <div className="flex items-center gap-3 rounded-2xl bg-black/40 border border-white/10 px-5 py-4">
+                  <SiKeycloak className="text-3xl text-white" />
+                  <span>Keycloak</span>
+                </div>
+
               </div>
             </div>
 
